@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLC Conveyor Control System | Tonye Davids</title>
+<meta name="description" content="Engineering portfolio of Tonye Davids, Mechanical Engineering, University of Waterloo">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<a class="brand" href="../index.html">Tonye Davids</a>
+<nav><a href="https://linkedin.com/in/tonyedavids">LinkedIn</a><a href="https://github.com/tonyedavids">GitHub</a><a href="../Tonye_Davids_Portfolio.pdf">PDF portfolio</a></nav>
+</div></header>
+<main class="wrap">
+
+<article class="project">
+<p class="crumb"><a href="../index.html">← All projects</a></p>
+<h1>PLC Conveyor Control System</h1>
+<p class="sub">Siemens S7 <span>|</span> TIA Portal <span>|</span> Ladder Logic <span>|</span> Oct 2025</p>
+<section class="block"><h2>What</h2>
+<p>Programmed a Siemens S7 PLC in TIA Portal to run a sensor-driven conveyor belt, with pushbutton jog control and red and green colour-sensor inputs.</p></section>
+<div class="cols">
+<section class="block"><h2>How</h2><ul>
+<li>Implemented a ladder-logic state machine using set/reset state bits for jog-left and jog-right control, with a 3 s auto-stop timeout on a TON timer</li>
+<li>Debounced pushbuttons with 100 ms TOF timers and filtered colour sensors with 2 s TON/TOF pairs to reject bounce and flicker</li>
+<li>Validated logic on hardware through online monitoring and forced I/O, adding flashing LED status feedback with MOVE instructions</li>
+</ul></section>
+</div>
+<div class="figrow n2">
+<figure><a href="../assets/img/ladder_states.jpg"><img src="../assets/img/ladder_states.jpg" alt="" loading="lazy"></a><figcaption>State-machine rungs: set/reset state bits drive jog left and jog right</figcaption></figure>
+<figure><a href="../assets/img/tia_photo.jpg"><img src="../assets/img/tia_photo.jpg" alt="" loading="lazy"></a><figcaption>Siemens TIA Portal on an S7-1200 (CPU 1215C)</figcaption></figure>
+</div>
+<div class="figrow n2">
+<figure><a href="../assets/img/ladder_debounce.jpg"><img src="../assets/img/ladder_debounce.jpg" alt="" loading="lazy"></a><figcaption>100 ms TOF button debounce</figcaption></figure>
+<figure><a href="../assets/img/ladder_sensor.jpg"><img src="../assets/img/ladder_sensor.jpg" alt="" loading="lazy"></a><figcaption>2 s TON/TOF colour-sensor filtering</figcaption></figure>
+</div>
+<nav class="pager">
+<a href="cube-it.html">← Cube-It</a>
+<a href="am-2025-printer-control.html">AM-2025 Printer Control Logic →</a>
+</nav></article>
+</main>
+<footer class="wrap foot">© Tonye Davids · Built from my portfolio PDF</footer>
+</body>
+</html>

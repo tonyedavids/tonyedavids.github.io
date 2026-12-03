@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cube-It | Tonye Davids</title>
+<meta name="description" content="Engineering portfolio of Tonye Davids, Mechanical Engineering, University of Waterloo">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<a class="brand" href="../index.html">Tonye Davids</a>
+<nav><a href="https://linkedin.com/in/tonyedavids">LinkedIn</a><a href="https://github.com/tonyedavids">GitHub</a><a href="../Tonye_Davids_Portfolio.pdf">PDF portfolio</a></nav>
+</div></header>
+<main class="wrap">
+
+<article class="project">
+<p class="crumb"><a href="../index.html">← All projects</a></p>
+<h1>Cube-It</h1>
+<p class="sub">ME 380 Design Project <span>|</span> Cube Placement Robot <span>|</span> Team of 5 <span>|</span> Fall 2026</p>
+<section class="block"><h2>What</h2>
+<p>A rotating-base crane with a servo-driven cable hoist and a suction gripper that picks up an aluminum cube and places it on a raised platform within ±3 mm. My part was electrical component selection, motor and electrical current testing, DoF movement testing, and co-writing the electrical controls code.</p></section>
+<div class="cols">
+<section class="block"><h2>How</h2><ul>
+<li>Tested four motors (MG995, 28BYJ-48, FIT0458, Feetech STS3215-12V) and moved to the STS3215, whose encoder lets software set target angle, zero position, and speed, making full automation possible</li>
+<li>Ran electrical current testing on the motors and DoF movement testing on the rotating base and hoist</li>
+<li>Co-wrote the controls code driving two STS3215 servos over a serial bus and a 12 V suction-release solenoid through an L298N H-bridge with a 500 ms pulse</li>
+</ul></section>
+<section class="block"><h2>Results (team design verification)</h2><ul>
+<li>Placed the cube within the ±3 mm spec in all 30 trials across platform heights up to 60 mm, with 1.64 mm mean error (max 2.25 mm)</li>
+<li>Ran fully automated with a 22.3 s maximum cycle time against a 30 s limit, and a rotating-base repeatability Cpk of 4.92</li>
+</ul></section>
+</div>
+<div class="figrow n1">
+<figure><a href="../assets/img/cube_photo.jpg"><img src="../assets/img/cube_photo.jpg" alt="" loading="lazy"></a><figcaption>Cube-It with the suction gripper and cable hoist</figcaption></figure>
+</div>
+<div class="figrow n1">
+<figure><a href="../assets/img/cube_motors.jpg"><img src="../assets/img/cube_motors.jpg" alt="" loading="lazy"></a><figcaption>Motor down-selection, ending on the encoder-equipped STS3215-12V</figcaption></figure>
+</div>
+<div class="figrow n1">
+<figure><a href="../assets/img/cube_demo.jpg"><img src="../assets/img/cube_demo.jpg" alt="" loading="lazy"></a><figcaption>Automated runs at normal, 30 mm, and 60 mm platform heights</figcaption></figure>
+</div>
+<nav class="pager">
+<a href="machine-assembly-redesign.html">← Machine Assembly Redesign</a>
+<a href="plc-conveyor-control.html">PLC Conveyor Control System →</a>
+</nav></article>
+</main>
+<footer class="wrap foot">© Tonye Davids · Built from my portfolio PDF</footer>
+</body>
+</html>

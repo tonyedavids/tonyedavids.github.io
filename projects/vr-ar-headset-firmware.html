@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VR/AR Headset Firmware | Tonye Davids</title>
+<meta name="description" content="Engineering portfolio of Tonye Davids, Mechanical Engineering, University of Waterloo">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<a class="brand" href="../index.html">Tonye Davids</a>
+<nav><a href="https://linkedin.com/in/tonyedavids">LinkedIn</a><a href="https://github.com/tonyedavids">GitHub</a><a href="../Tonye_Davids_Portfolio.pdf">PDF portfolio</a></nav>
+</div></header>
+<main class="wrap">
+
+<article class="project">
+<p class="crumb"><a href="../index.html">← All projects</a></p>
+<h1>VR/AR Headset Firmware</h1>
+<p class="sub">Waterloo Reality Labs <span>|</span> Embedded Systems Engineering Intern <span>|</span> Sep 2025 – May 2026</p>
+<section class="block"><h2>What</h2>
+<p>Wrote firmware for two headset prototypes: closed-loop motor control for an open-source VR headset&#x27;s motor-actuated lens assembly that adjusts the wearer&#x27;s visual focus, and the camera-to-display pipeline for a holographic-lens AR prototype.</p></section>
+<div class="cols">
+<section class="block"><h2>How</h2><ul>
+<li>Developed closed-loop motor-control firmware driving the motor-actuated lens assembly</li>
+<li>Built multicore C firmware on a Raspberry Pi RP2040 for the camera-to-display pipeline, optimizing frame buffering and RGB565 conversion</li>
+<li>Brought up SPI, I2C, UART, and TinyUSB peripherals and resolved cross-core synchronization issues</li>
+</ul></section>
+<section class="block"><h2>Results</h2><ul>
+<li>Reached 20+ FPS camera-to-display throughput with sub-50 ms glass-to-glass latency on the AR prototype</li>
+<li>Cut system bring-up time by 50%</li>
+</ul></section>
+</div>
+<div class="figrow n2">
+<figure><a href="../assets/img/wrl_photo.jpg"><img src="../assets/img/wrl_photo.jpg" alt="" loading="lazy"></a><figcaption>Multicore camera-to-display firmware in development beside the headset prototype</figcaption></figure>
+<figure><a href="../assets/img/wrl_cad.png"><img src="../assets/img/wrl_cad.png" alt="" loading="lazy"></a><figcaption>CAD of the VR glasses assembly</figcaption></figure>
+</div>
+<nav class="pager">
+<span></span>
+<a href="machine-assembly-redesign.html">Machine Assembly Redesign →</a>
+</nav></article>
+</main>
+<footer class="wrap foot">© Tonye Davids · Built from my portfolio PDF</footer>
+</body>
+</html>

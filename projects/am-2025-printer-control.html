@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AM-2025 Printer Control Logic | Tonye Davids</title>
+<meta name="description" content="Engineering portfolio of Tonye Davids, Mechanical Engineering, University of Waterloo">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<a class="brand" href="../index.html">Tonye Davids</a>
+<nav><a href="https://linkedin.com/in/tonyedavids">LinkedIn</a><a href="https://github.com/tonyedavids">GitHub</a><a href="../Tonye_Davids_Portfolio.pdf">PDF portfolio</a></nav>
+</div></header>
+<main class="wrap">
+
+<article class="project">
+<p class="crumb"><a href="../index.html">← All projects</a></p>
+<h1>AM-2025 Printer Control Logic</h1>
+<p class="sub">ME 262 Final Project <span>|</span> University of Waterloo <span>|</span> Jul 2025</p>
+<section class="block"><h2>What</h2>
+<p>Designed the PLC state-machine logic for AM-2025, a binder-jet powder-bed 3D printer, covering the full build cycle from initial check through recoating, rolling, dispensing, drying, and cool-down. Team project; I designed the PLC logic.</p></section>
+<div class="cols">
+<section class="block"><h2>How</h2><ul>
+<li>Encoded states in 5-bit grey code so only one bit changes per transition, reducing the chance of transition errors</li>
+<li>Gated each transition on encoder positions read with X4 decoding, limit-switch homing, and sensor checks such as powder level and layer thickness</li>
+<li>Used TON timers for dwell steps such as a 5 s binder set time, and a layer counter that loops back to recoating until the part is complete</li>
+</ul></section>
+<section class="block"><h2>Safety</h2><ul>
+<li>Added an error state (11111), reachable from any state, that stops all motors and holds until an operator resets it</li>
+<li>Specified a door interlock that stays locked whenever the machine leaves idle, plus an automatic printhead-cleaning routine after idle time</li>
+</ul></section>
+</div>
+<div class="figrow n1">
+<figure><a href="../assets/img/am_image4.png"><img src="../assets/img/am_image4.png" alt="" loading="lazy"></a><figcaption>Error state entered on fault, released only by operator reset</figcaption></figure>
+</div>
+<div class="figrow n2">
+<figure><a href="../assets/img/am_image2.png"><img src="../assets/img/am_image2.png" alt="" loading="lazy"></a></figure>
+<figure><a href="../assets/img/am_image3.png"><img src="../assets/img/am_image3.png" alt="" loading="lazy"></a></figure>
+</div>
+<p class="rowcap">Full state diagram: each colour is one process stage, from initial check to cool-down</p>
+<nav class="pager">
+<a href="plc-conveyor-control.html">← PLC Conveyor Control System</a>
+<a href="chemical-safety-assistant.html">Chemical Safety Assistant →</a>
+</nav></article>
+</main>
+<footer class="wrap foot">© Tonye Davids · Built from my portfolio PDF</footer>
+</body>
+</html>

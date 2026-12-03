@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chemical Safety Assistant | Tonye Davids</title>
+<meta name="description" content="Engineering portfolio of Tonye Davids, Mechanical Engineering, University of Waterloo">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<a class="brand" href="../index.html">Tonye Davids</a>
+<nav><a href="https://linkedin.com/in/tonyedavids">LinkedIn</a><a href="https://github.com/tonyedavids">GitHub</a><a href="../Tonye_Davids_Portfolio.pdf">PDF portfolio</a></nav>
+</div></header>
+<main class="wrap">
+
+<article class="project">
+<p class="crumb"><a href="../index.html">← All projects</a></p>
+<h1>Chemical Safety Assistant</h1>
+<p class="sub">ME 101 Design Project <span>|</span> Gantry Sorting Robot <span>|</span> Winter 2024</p>
+<section class="block"><h2>What</h2>
+<p>Wrote the program for a team-built gantry robot that reads the colour of beads in a cup and carries the cup to the matching one of 4 bins, simulating hazardous chemical waste sorting.</p></section>
+<div class="cols">
+<section class="block"><h2>How</h2><ul>
+<li>Programmed the EV3 in RobotC (C-based), splitting the sequence into functions for colour checking, x/y moves, the gripper, the lift platform, and a tally display</li>
+<li>Converted target distances in cm to motor-encoder counts using each rack and pinion&#x27;s gear pitch radius</li>
+<li>Kept every move distance as a named constant, so mechanical changes during testing needed new values instead of rewritten code</li>
+<li>Added a button passcode before start-up and a touch-sensor emergency stop that ends the run immediately</li>
+</ul></section>
+<section class="block"><h2>Results</h2><ul>
+<li>Completed the sorting sequence in under 25 s in 80% of 15 timed trials, meeting the reliability target</li>
+<li>Team build came in at $53.10 against a $100 budget</li>
+</ul></section>
+</div>
+<div class="figrow n1">
+<figure><a href="../assets/img/me101_image2.jpg"><img src="../assets/img/me101_image2.jpg" alt="" loading="lazy"></a><figcaption>The finished robot on demo day</figcaption></figure>
+</div>
+<div class="figrow n3">
+<figure><a href="../assets/img/me101_image64.jpg"><img src="../assets/img/me101_image64.jpg" alt="" loading="lazy"></a><figcaption>Rack and pinion drive</figcaption></figure>
+<figure><a href="../assets/img/me101_image63.jpg"><img src="../assets/img/me101_image63.jpg" alt="" loading="lazy"></a><figcaption>Gripper</figcaption></figure>
+<figure><a href="../assets/img/me101_image97.jpg"><img src="../assets/img/me101_image97.jpg" alt="" loading="lazy"></a><figcaption>goXY(): the full pick-and-place sequence built from the move functions</figcaption></figure>
+</div>
+<nav class="pager">
+<a href="am-2025-printer-control.html">← AM-2025 Printer Control Logic</a>
+<span></span>
+</nav></article>
+</main>
+<footer class="wrap foot">© Tonye Davids · Built from my portfolio PDF</footer>
+</body>
+</html>
